@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>crear una interficie</title>
+
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      margin: 0;
+      font-family: Helvetica, Arial, sans-serif;
+      justify-content: center;
+      align-items: center
+    }
+
+    .lienzo {
+      position: relative;
+      width: 1200px;
+      height: 1200px;
+    }
+
+
+    .rect-vertical {
+      position: absolute;
+      left: 882px;
+      top: 71px;
+      width: 247px;
+      height: 847px;
+      background: linear-gradient(to right, #000DFF, #B3C0FF);
+}
+
+    .rect-horizontal {
+      position: absolute;
+      left: 71px;
+      top: 918px;
+      width: 1058px;
+      height: 247px;
+      background: linear-gradient(to right, #000DFF, #B3C0FF);
+    }
+
+    .titulo {
+      position: absolute;
+      left: 71px;
+      top: 71px;
+      width: 353px;
+      margin: 0;
+      font-size: 34px;
+      letter-spacing: -1px;
+      line-height: 43px;
+    }
+
+    .texto {
+      position: absolute;
+      left: 478px;
+      top: 71px;
+      width: 353px;
+      margin: 0;
+      font-size: 16px;
+      line-height: 23px;
+    }
+
+    .circulo-pequeno {
+      position: absolute;
+      left: 117px;
+      top: 556px;
+      width: 164px;
+      height: 164px;
+      border-radius: 50%;
+      background-color: #00FF1E;
+    }
+
+    .circulo-grande {
+      position: absolute;
+      left: 518px;
+      top: 460px;
+      width: 364px;
+      height: 364px;
+      border-radius: 50%;
+      background-color: #00FF1E;
+    }
+
+    .barra-naranja {
+      position: absolute;
+      left: 70px;
+      top: 810px;
+      width: 1059px;
+      height: 122px;
+      background-color: #FF8000;
+      transform: rotate(12deg);
+    }
+
+    .barra-azul {
+      position: absolute;
+      left: 469px;
+      top: 373px;
+      width: 36px;
+      height: 462px;
+      background-color: #000DFF;
+      transform: rotate(40deg);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="lienzo">
+    <div class="rect-vertical"></div>
+    <div class="rect-horizontal"></div>
+
+    <h1 class="titulo">Lorem ipsum dolor sit amet, lorem impsum sit amet consectetur at adipiscing sed do eiusmod tempor.</h1>
+
+    <p class="texto">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit.</p>
+
+    <div class="circulo-pequeno"></div>
+    <div class="circulo-grande"></div>
+    <div class="barra-naranja"></div>
+    <div class="barra-azul"></div>
+  </div>
+
+</body>
+</html>
